@@ -14,3 +14,13 @@ cargo test
 ```
 
 Part of the SigmaOS multi-repository component ecosystem.
+
+## Usage
+
+```bash
+sigmaos-workspace --help    # members | build | test | clippy | metadata
+```
+
+## Commands
+
+`members | build | test | clippy | metadata`
