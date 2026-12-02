@@ -3,7 +3,7 @@ name = "sigmaos-workspace"
 version = "0.1.0"
 edition = "2021"
 description = "SigmaOS core workspace manifest and component metadata"
-license = "MIT"
+license = "GPL-3.0-or-later"
 
 [dependencies]
 sigmaos_initramfs = { path = "crates/initramfs" }
