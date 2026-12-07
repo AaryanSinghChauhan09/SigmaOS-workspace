@@ -27,9 +27,17 @@ fn workspace_root() -> PathBuf {
 
 fn cargo(args: &[&str]) -> i32 {
     let root = workspace_root();
-    match Command::new("cargo").arg("-C").arg(&root).args(args).status() {
+    match Command::new("cargo")
+        .arg("-C")
+        .arg(&root)
+        .args(args)
+        .status()
+    {
         Ok(s) => s.code().unwrap_or(1),
-        Err(e) => { eprintln!("sigmaos-workspace: cargo failed: {e}"); 1 }
+        Err(e) => {
+            eprintln!("sigmaos-workspace: cargo failed: {e}");
+            1
+        }
     }
 }
 
@@ -63,20 +71,27 @@ fn members() -> i32 {
             count += 1;
         }
     }
-    if count == 0 { println!("no members found in {}", manifest.display()); }
+    if count == 0 {
+        println!("no members found in {}", manifest.display());
+    }
     0
 }
 
 fn main() {
     let args: Vec<String> = env::args().skip(1).collect();
-    if args.is_empty() { usage(); }
+    if args.is_empty() {
+        usage();
+    }
     let code = match args[0].as_str() {
         "members" => members(),
         "build" => cargo(&["build", "--workspace"]),
         "test" => cargo(&["test", "--workspace"]),
         "clippy" => cargo(&["clippy", "--workspace", "--", "-D", "warnings"]),
         "metadata" => cargo(&["metadata", "--format-version", "1"]),
-        other => { eprintln!("sigmaos-workspace: unknown command: {other}"); usage(); }
+        other => {
+            eprintln!("sigmaos-workspace: unknown command: {other}");
+            usage();
+        }
     };
     exit(code);
 }

@@ -38,11 +38,16 @@ pub enum Layer {
 /// Map a member directory to its architectural layer.
 pub fn layer_of(member: &str) -> Option<Layer> {
     match member {
-        "SigmaOS-kernel" | "SigmaOS-vfs" | "SigmaOS-scheduler"
-        | "SigmaOS-driver-framework" | "SigmaOS-interrupt" | "SigmaOS-allocators" => {
-            Some(Layer::Kernel)
-        }
-        "SigmaOS-init" | "SigmaOS-boot-manager" | "SigmaOS-posix" | "SigmaOS-sys"
+        "SigmaOS-kernel"
+        | "SigmaOS-vfs"
+        | "SigmaOS-scheduler"
+        | "SigmaOS-driver-framework"
+        | "SigmaOS-interrupt"
+        | "SigmaOS-allocators" => Some(Layer::Kernel),
+        "SigmaOS-init"
+        | "SigmaOS-boot-manager"
+        | "SigmaOS-posix"
+        | "SigmaOS-sys"
         | "SigmaOS-memory-manager" => Some(Layer::System),
         "SigmaOS-coreutils" | "SigmaOS-initramfs" => Some(Layer::Userland),
         _ => None,
@@ -89,7 +94,6 @@ mod tests {
         assert_eq!(total, CORE_MEMBERS.len());
     }
 }
-
 
 #[cfg(test)]
 mod workspace_extra_tests {
