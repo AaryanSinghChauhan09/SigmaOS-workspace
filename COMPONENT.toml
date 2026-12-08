@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-workspace"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS-workspace — Cargo workspace consolidation for core components."
 upstream = []

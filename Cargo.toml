@@ -19,12 +19,9 @@ members = [
     "crates/scheduler",
     "crates/driver_framework",
     "crates/init",
-    "crates/posix",
     "crates/sys",
     "crates/initramfs",
     "crates/coreutils",
     "crates/boot_manager",
     "crates/memory_manager",
-    "crates/interrupt",
-    "crates/allocators",
 ]

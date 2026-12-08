@@ -13,10 +13,7 @@ pub const CORE_MEMBERS: &[&str] = &[
     "SigmaOS-vfs",
     "SigmaOS-scheduler",
     "SigmaOS-driver-framework",
-    "SigmaOS-interrupt",
     "SigmaOS-init",
-    "SigmaOS-allocators",
-    "SigmaOS-posix",
     "SigmaOS-sys",
     "SigmaOS-initramfs",
     "SigmaOS-coreutils",
@@ -38,17 +35,12 @@ pub enum Layer {
 /// Map a member directory to its architectural layer.
 pub fn layer_of(member: &str) -> Option<Layer> {
     match member {
-        "SigmaOS-kernel"
-        | "SigmaOS-vfs"
-        | "SigmaOS-scheduler"
-        | "SigmaOS-driver-framework"
-        | "SigmaOS-interrupt"
-        | "SigmaOS-allocators" => Some(Layer::Kernel),
-        "SigmaOS-init"
-        | "SigmaOS-boot-manager"
-        | "SigmaOS-posix"
-        | "SigmaOS-sys"
-        | "SigmaOS-memory-manager" => Some(Layer::System),
+        "SigmaOS-kernel" | "SigmaOS-vfs" | "SigmaOS-scheduler" | "SigmaOS-driver-framework" => {
+            Some(Layer::Kernel)
+        }
+        "SigmaOS-init" | "SigmaOS-boot-manager" | "SigmaOS-sys" | "SigmaOS-memory-manager" => {
+            Some(Layer::System)
+        }
         "SigmaOS-coreutils" | "SigmaOS-initramfs" => Some(Layer::Userland),
         _ => None,
     }
