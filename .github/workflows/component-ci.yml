@@ -26,6 +26,14 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
+      - name: Fetch sibling component repos (crates/* are symlinks)
+        run: |
+          set -euo pipefail
+          parent="$(cd "$GITHUB_WORKSPACE/.." && pwd)"
+          for repo in SigmaOS-boot-manager SigmaOS-sys SigmaOS-initramfs SigmaOS-kernel SigmaOS-scheduler SigmaOS-coreutils SigmaOS-memory-manager SigmaOS-vfs SigmaOS-driver-framework SigmaOS-init; do
+            git clone --depth 1 "https://github.com/AaryanSinghChauhan09/${repo}.git" "${parent}/${repo}"
+          done
+
       - name: Install Rust
         uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
         with:
