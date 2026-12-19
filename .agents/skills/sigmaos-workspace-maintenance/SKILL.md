@@ -1,6 +1,6 @@
 ---
 name: sigmaos-workspace-maintenance
-description: Maintain SigmaOS-workspace (system): SigmaOS-workspace — Cargo workspace consolidation for core components.
+description: "Maintain SigmaOS-workspace (system): SigmaOS-workspace — Cargo workspace consolidation for core components."
 ---
 
 # SigmaOS-workspace Maintenance & Parity Skill
