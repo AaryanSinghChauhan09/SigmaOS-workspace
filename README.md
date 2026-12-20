@@ -27,4 +27,4 @@ sigmaos-workspace --help    # members | build | test | clippy | metadata
 
 ## See Also
 
-- [SigmaOS-pkg-solver](../SigmaOS-pkg-solver/README.md) — package solver- [SigmaOS-makepkg](../SigmaOS-makepkg/README.md) — package builder
+- [SigmaOS-pkg-solver](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-solver) — package solver- [SigmaOS-makepkg](https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg) — package builder
