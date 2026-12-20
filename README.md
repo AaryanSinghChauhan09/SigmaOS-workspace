@@ -1,6 +1,6 @@
 # SigmaOS-workspace
 
-GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS-workspace — Cargo workspace consolidation for core components.
 
 - **Category:** Desktop
 - **Engine:** workspace_manager
