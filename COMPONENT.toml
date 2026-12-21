@@ -7,7 +7,7 @@ description = "SigmaOS-workspace — Cargo workspace consolidation for core comp
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-workspace"]
 depends_on = []
 
 [maturity]
