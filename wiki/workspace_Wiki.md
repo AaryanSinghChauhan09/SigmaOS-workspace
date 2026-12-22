@@ -4,7 +4,7 @@ SigmaOS-workspace — Cargo workspace consolidation for core components
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-workspace`
 - **Maturity:** Implemented
 - **Language:** rust
 
