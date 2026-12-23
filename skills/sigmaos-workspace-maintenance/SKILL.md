@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-workspace` code, tests, manifests, or
 |-------|-------|
 | **Name** | `SigmaOS-workspace` |
 | **Kebab** | `workspace` |
-| **Description** | SigmaOS-workspace — Cargo workspace consolidation for core components. |
+| **Description** | Cargo workspace consolidation for core components. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

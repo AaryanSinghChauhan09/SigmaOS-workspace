@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS-workspace — Cargo workspace consolidation for core components.
+- **Description:** Cargo workspace consolidation for core components.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-workspace` · Version `0.1.0` · Kind `workspace_manager` · Category `Desktop`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

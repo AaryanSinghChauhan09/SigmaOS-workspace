@@ -1,6 +1,6 @@
 # SigmaOS-workspace
 
-- **Description:** SigmaOS-workspace — Cargo workspace consolidation for core components.
+- **Description:** Cargo workspace consolidation for core components.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~206 non-empty LOC
 - **Tests:** `tests/` present
