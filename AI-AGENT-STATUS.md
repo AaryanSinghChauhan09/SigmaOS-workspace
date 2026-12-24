@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-workspace
-- **Description:** SigmaOS-workspace — Cargo workspace consolidation for core components.
+- **Description:** Cargo workspace consolidation for core components.
 - **Implementation:** Rust — 3 source file(s), ~216 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
-- **Working tree:** clean
+- **Last commit:** docs: strip name-prefix from component description (2026-12-23)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
