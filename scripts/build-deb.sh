@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Cargo workspace consolidation for core components.
- Cargo workspace consolidation for core components.
+ SigmaOS component: Cargo workspace consolidation for core components.
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
