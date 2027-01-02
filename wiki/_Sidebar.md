@@ -1,6 +1,7 @@
 ## SigmaOS-workspace
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-workspace — Development Plan
 - [workspace_Wiki](workspace_Wiki.md) — SigmaOS-workspace Component Wiki
 
 ## Fleet
